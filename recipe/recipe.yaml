@@ -23,6 +23,7 @@ outputs:
         - ${{ compiler('rust') }}
         - ${{ stdlib('c') }}
         - brush
+        - buf
         - cargo-auditable
         - cargo-bundle-licenses
         - pkg-config
@@ -170,6 +171,7 @@ outputs:
         - ${{ compiler('c') }}
         - ${{ stdlib('c') }}
         - brush
+        - buf
         - cargo-bundle-licenses
         - if: build_platform != target_platform
           then:
